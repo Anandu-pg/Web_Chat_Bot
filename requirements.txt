@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-google-genai
+langchain_huggingface
+sentence-transformers
+faiss-cpu
+unstructured
+torch
+torchvision
+torchaudio
+python-dotenv
+validators
