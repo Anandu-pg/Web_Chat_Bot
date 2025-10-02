@@ -26,6 +26,14 @@ streamlit run app.py
 - Keep .env secret and models/ folder is ignored in Git
 - Recommended Python 3.10+
 
+## FAISS Database
+- FAISS (Facebook AI Similarity Search) is used for efficient similarity search
+- Converts website text into embeddings for fast retrieval
+- Stores vectors in memory for quick question-answer matching
+- Automatically builds index when processing new websites
+- Index is temporary and rebuilt each session
+- Optimized for fast similarity searches on dense vectors
+
 ## Dependencies
 - streamlit
 - sentence-transformers
